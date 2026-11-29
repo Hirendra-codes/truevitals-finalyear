@@ -26,7 +26,7 @@ TECH STACK:
 
 - Desktop + tablet + mobile/iOS-friendly layouts
 
-DESIGN DIRECTION:
+DESIGN DIRECTION: 
 
 Create a premium 2026-era healthcare technology website inspired by Apple-style product design.
 
