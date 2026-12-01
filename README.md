@@ -3,7 +3,7 @@
 Build ONLY the frontend structure/UI for a modern healthcare web app called “TrueVitals”.
 
 IMPORTANT:  
- 
+  
 This is a STRUCTURE-FIRST implementation.
 
 Do NOT build backend functionality, authentication, database, AI processing, API integrations, doctor booking logic, video calls, notifications, or real medical analysis yet.
