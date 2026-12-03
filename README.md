@@ -11,7 +11,7 @@ Do NOT build backend functionality, authentication, database, AI processing, API
 Use the attached reference image as the primary visual/layout reference.  
   
 TECH STACK:    
-
+ 
 - React
 
 - TypeScript
