@@ -16,7 +16,7 @@ TECH STACK:
 
 - TypeScript
 
-- Tailwind CSS
+- Tailwind CSS 
 
 - Lucide React icons
 
