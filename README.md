@@ -48,7 +48,7 @@ Visual language:
 
 - Generous whitespace
 
-- Premium typography
+- Premium typography 
 
 - Minimal iconography
 
