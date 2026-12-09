@@ -82,7 +82,7 @@ PAGE STRUCTURE
 
 Create ONE long landing page with the following sections:
 
-1. STICKY NAVBAR
+1. STICKY NAVBAR 
 
 --------------------------------
 
