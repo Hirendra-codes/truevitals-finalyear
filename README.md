@@ -108,7 +108,7 @@ Get Started
 
 Desktop navigation should be horizontal.
 
-Mobile:
+Mobile: 
 
 Use a clean compact navbar with logo + hamburger menu.
 
