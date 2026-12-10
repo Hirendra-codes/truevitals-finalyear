@@ -1,7 +1,7 @@
     # TrueVitals UI Structure    
  
 Build ONLY the frontend structure/UI for a modern healthcare web app called “TrueVitals”.
-
+ 
 IMPORTANT:                        
      
 This is a STRUCTURE-FIRST implementation. 
