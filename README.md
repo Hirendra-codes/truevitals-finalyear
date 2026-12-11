@@ -10,7 +10,7 @@ Do NOT build backend functionality,  authentication, database, AI processing, AP
   
 Use the attached reference image as the  primary visual/layout reference.     
      
-TECH STACK:                           
+TECH STACK:                            
   
 - React 
 
