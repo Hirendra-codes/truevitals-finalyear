@@ -14,7 +14,7 @@ TECH STACK:
     
 - React 
 
-- TypeScript
+- TypeScript 
 
 - Tailwind CSS 
 
