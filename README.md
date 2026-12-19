@@ -12,7 +12,7 @@ Use the attached reference image as the  primary visual/layout reference.
         
 TECH STACK:                                          
      
-- React 
+- React  
 
 - TypeScript 
 
