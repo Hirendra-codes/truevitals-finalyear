@@ -2,7 +2,7 @@ import os
 from dotenv import load_dotenv
 from flask import Flask, request, jsonify
 from flask_cors import CORS
-from google import genai
+from google import genai 
 from google.genai import types 
 
 load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
