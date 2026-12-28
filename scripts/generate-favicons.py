@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw
 import os 
-
+ 
 source_path = "public/media/logo.png"
 public_dir = "public"
 
