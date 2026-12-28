@@ -6,7 +6,7 @@ public_dir = "public"
 
 img = Image.open(source_path).convert("RGBA")
 width, height = img.size 
- 
+  
 # We want the icon to look crisp and clear at all resolutions.
 # The logo has a rounded glass squircle. Let's make a version with rounded corner alpha mask
 # so it blends seamlessly into both light and dark browser tab bars.
