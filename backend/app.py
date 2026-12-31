@@ -5,7 +5,7 @@ from flask_cors import CORS
 from google import genai 
 from google.genai import types 
 
-load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
+load_dotenv(os.path.join(os.path.dirname(__file__), ".env")) 
    
 app = Flask(__name__)                         
 CORS(app)                          
