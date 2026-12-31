@@ -24,7 +24,7 @@ EMERGENCY_KEYWORDS = [
     "chest pain", "can't breathe", "cannot breathe", "shortness of breath",
     "stroke", "severe bleeding", "heart attack", "unconscious", "seizure", "choking"
 ]
-
+ 
 EMERGENCY_REPLY = (
     "🚨 EMERGENCY DETECTED\n\n"
     "• Call emergency services immediately (112 / 108 in India, 911 in the US).\n"
